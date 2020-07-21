@@ -10,7 +10,7 @@ Select items in the tree view on the left. Information about the selected item a
 
 # Remarks
 
-The DXGI section shows Direct3D 10, Direct3D 10.1, Direct3D 11, and DirectX 12 devices. As the majority of format support is required in the definition of these APIs, the tool only shows "optional" features that may or may not be present. The Direct3D 10 "Features" node, the ``D3D10_FEATURE_LEVEL_*`` nodes, and the ``D3D_FEATURE_LEVEL_`` nodes show a summary of the features available derived for the given hardware feature level. The remainder of the nodes show the results of ``CheckFormatSupport`` and ``CheckFeatureSupport`` calls for optional format usage.
+The DXGI section shows Direct3D 10, Direct3D 10.1, Direct3D 11, and DirectX 12 devices. As the majority of format support is required in the definition of these APIs, the tool only shows "optional" features that may or may not be present. The Direct3D 10 "Features" node, the ``D3D10_FEATURE_LEVEL_*`` nodes, and the ``D3D_FEATURE_LEVEL_`` nodes show a summary of the features available derived for the given hardware feature level. The remainder of the nodes show the results of ``CheckFormatSupport`` and ``CheckFeatureSupport`` calls for optional format usage and features.
 
 > The tool no longer supports Direct3D 8 or prior, DirectInput, DirectSound, DirectPlay, or DirectMusic
 
