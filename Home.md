@@ -1,3 +1,5 @@
+[![DxCapsViewer.exe](https://img.shields.io/github/downloads/microsoft/DxCapsViewer/latest/dxcapsviewer.exe?style=for-the-badge)](https://github.com/microsoft/DxCapsViewer/releases/latest/download/dxcapsviewer.exe)
+
 ![DirectX Logo](https://github.com/microsoft/DxCapsViewer/wiki/Dx_Logo.gif)  The **DirectX Caps Viewer** shows information about Direct3D 9, 10.0, 10.1, 11.x, and 12.
 
 Developers should use this tool to verify the capabilities of their development and test computers, making sure that DirectX applications correctly test for current computer capabilities. It is suggested that applications be designed with fallback strategies if the required features are not available.
