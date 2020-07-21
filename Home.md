@@ -24,4 +24,4 @@ See [Microsoft Docs](https://docs.microsoft.com/en-us/windows/win32/directx-sdk-
 
 # Credits
 
-This tool dates back to the DirectX 5 era or even earlier, so a complete list of who contributed to this tool are lost to the mists of time. Thanks to Michael Anderson, Paul Bleisch, Andy Glaister, Amar Patel, Chuck Walbourn, Mikey Wetzel, and the numerous other Microsoft engineers who contributed to the DirectX SDK over the years.
+This tool dates back to the DirectX 5 era or even earlier, so a complete list of who contributed to this tool is lost to the mists of time. Thanks to Michael Anderson, Paul Bleisch, Andy Glaister, Amar Patel, Chuck Walbourn, Mikey Wetzel, and the numerous other Microsoft engineers who contributed to the DirectX SDK over the years.
