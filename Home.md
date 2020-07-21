@@ -1,4 +1,4 @@
-The **DirectX Caps Viewer** shows information about Direct3D 9, 10.0, 10.1, 11.x, and 12.
+![DirectX Logo](https://github.com/microsoft/DxCapsViewer/wiki/Dx_Logo.gif)  The **DirectX Caps Viewer** shows information about Direct3D 9, 10.0, 10.1, 11.x, and 12.
 
 Developers should use this tool to verify the capabilities of their development and test computers, making sure that DirectX applications correctly test for current computer capabilities. It is suggested that applications be designed with fallback strategies if the required features are not available.
 
@@ -13,3 +13,13 @@ Select items in the tree view on the left. Information about the selected item a
 The DXGI section shows Direct3D 10, Direct3D 10.1, and Direct3D 11 devices. As the majority of format support is required in the definition of these APIs, the tool only shows "optional" features that may or may not be present. The Direct3D 10 "Features" node, the ``D3D10_FEATURE_LEVEL_*`` nodes, and the ``D3D_FEATURE_LEVEL_`` nodes show a summary of the features available derived for the given hardware feature level. The remainder of the nodes show the results of ``CheckFormatSupport`` and ``CheckFeatureSupport`` calls for optional format usage.
 
 > The tool no longer supports Direct3D 8 or prior, DirectInput, DirectSound, DirectPlay, or DirectMusic
+
+# Background
+
+The ``DxCapsViewer.exe`` tool dates back to early versions of the DirectX SDK, and shipped up through the legacy DirectX SDK (June 2010) release. A version of this tool was then added to the Windows SDK for Windows 8, and it continues to ship in the Windows 10 SDK.
+
+See [Microsoft Docs](https://docs.microsoft.com/en-us/windows/win32/directx-sdk--august-2009-)
+
+# Credits
+
+This tool dates back to the DirectX 5 era or even earlier, so a complete list of who contributed to this tool are lost to the mists of time. Thanks to Michael Anderson, Paul Bleisch, Andy Glaister, Amar Patel, Chuck Walbourn, Mikey Wetzel, and the numerous other Microsoft engineers who contributed to the DirectX SDK over the years.
