@@ -1,4 +1,6 @@
-[![DxCapsViewer.exe](https://img.shields.io/github/downloads/microsoft/DxCapsViewer/latest/dxcapsviewer.exe?style=for-the-badge)](https://github.com/microsoft/DxCapsViewer/releases/latest/download/dxcapsviewer.exe)
+[![DxCapsViewer.exe](https://img.shields.io/github/downloads/microsoft/DxCapsViewer/latest/dxcapsviewer.exe?style=for-the-badge)](https://github.com/microsoft/DxCapsViewer/releases/latest/download/dxcapsviewer.exe) [![GitHub Release Date](https://img.shields.io/github/release-date/microsoft/DxCapsViewer?style=for-the-badge)](https://github.com/microsoft/DxCapsViewer/releases/latest)
+
+![GitHub last commit](https://img.shields.io/github/last-commit/microsoft/DxCapsViewer?style=for-the-badge)
 
 ![DirectX Logo](https://github.com/microsoft/DxCapsViewer/wiki/Dx_Logo.gif)  The **DirectX Caps Viewer** shows information about Direct3D 9, 10.0, 10.1, 11.x, and 12.
 
