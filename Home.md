@@ -1,3 +1,5 @@
+https://go.microsoft.com/fwlink/?linkid=2136896
+
 [![DxCapsViewer.exe](https://img.shields.io/github/downloads/microsoft/DxCapsViewer/latest/dxcapsviewer.exe?style=for-the-badge)](https://github.com/microsoft/DxCapsViewer/releases/latest/download/dxcapsviewer.exe) [![GitHub Release Date](https://img.shields.io/github/release-date/microsoft/DxCapsViewer?style=for-the-badge)](https://github.com/microsoft/DxCapsViewer/releases/latest)
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/microsoft/DxCapsViewer?style=for-the-badge)
