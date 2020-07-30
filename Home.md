@@ -22,6 +22,18 @@ The DXGI section shows Direct3D 10, Direct3D 10.1, Direct3D 11, and DirectX 12 d
 
 > The tool no longer supports Direct3D 8 or prior, DirectInput, DirectSound, DirectPlay, or DirectMusic
 
+# Building
+
+This project is set up to use [CMake](https://cmake.org/) version 3.11 or later.
+
+Using VS 2019 with **C++ CMake tools for Windows** component installed, you can open the ``CMakeLists.txt`` and build directly from the IDE. See [Microsoft Docs](https://docs.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio). If you wish to use clang/LLVM instead of Visual C++, you must also have the **Clang Compiler for Windows** component installed.
+
+Using the command-line, you can generate a VS 2019 sln/vcxproj using:
+
+```
+cmake -G "Visual Studio 16 2019" -A x64 -B out -DCMAKE_SYSTEM_VERSION=10.0.19041.0
+```
+
 # Background
 
 The ``DxCapsViewer.exe`` tool dates back to early versions of the DirectX SDK, and shipped up through the legacy DirectX SDK (June 2010) release. A version of this tool was then added to the Windows SDK for Windows 8, and it continues to ship in the Windows 10 SDK.
