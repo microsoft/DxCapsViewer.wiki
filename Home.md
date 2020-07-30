@@ -24,9 +24,11 @@ The DXGI section shows Direct3D 10, Direct3D 10.1, Direct3D 11, and DirectX 12 d
 
 # Building from source
 
-This project is set up to use [CMake](https://cmake.org/) version 3.11 or later.
+This project is set up to use [CMake](https://cmake.org/) version 3.11 or later, and requires you have the latest Windows 10 SDK installed ([19041](https://walbourn.github.io/windows-10-may-2020-update-sdk/)) or later.
 
-Using VS 2019 with **C++ CMake tools for Windows** component installed, you can open the ``CMakeLists.txt`` and build directly from the IDE. See [Microsoft Docs](https://docs.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio). If you wish to use clang/LLVM instead of Visual C++, you must also have the **Clang Compiler for Windows** component installed.
+Using VS 2019 with **C++ CMake tools for Windows** component installed, you can open the ``CMakeLists.txt`` and build directly from the IDE. See [Microsoft Docs](https://docs.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio).
+
+If you wish to use clang/LLVM instead of Visual C++ with VS 2019, you must also have the **Clang Compiler for Windows** component installed.
 
 Using the command-line, you can generate a VS 2019 sln/vcxproj using:
 
