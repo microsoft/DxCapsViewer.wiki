@@ -22,7 +22,7 @@ The DXGI section shows Direct3D 10, Direct3D 10.1, Direct3D 11, and DirectX 12 d
 
 > The tool no longer supports Direct3D 8 or prior, DirectInput, DirectSound, DirectPlay, or DirectMusic
 
-# Building
+# Building from source
 
 This project is set up to use [CMake](https://cmake.org/) version 3.11 or later.
 
