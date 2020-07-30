@@ -10,6 +10,8 @@ Developers should use this tool to verify the capabilities of their development 
 
 ![DxCapsViewer](https://github.com/microsoft/DxCapsViewer/wiki/Screenshot.png)
 
+See [this blog post](https://walbourn.github.io/directx-caps-viewer-update/)
+
 # User's Guide
 
 Select items in the tree view on the left. Information about the selected item appears in the pane on the right.
