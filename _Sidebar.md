@@ -12,3 +12,7 @@
 [DirectXTex](https://github.com/microsoft/DirectXTex)
 
 [DirectXMesh](https://github.com/Microsoft/DirectXMesh)
+
+# See also
+
+[DirectX Landing Page](https://devblogs.microsoft.com/directx/landing-page/)
