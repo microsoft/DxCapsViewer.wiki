@@ -2,7 +2,7 @@ https://go.microsoft.com/fwlink/?linkid=2136896
 
 [![DxCapsViewer.exe](https://img.shields.io/github/downloads/microsoft/DxCapsViewer/latest/dxcapsviewer.exe?style=for-the-badge)](https://github.com/microsoft/DxCapsViewer/releases/latest/download/dxcapsviewer.exe) [![GitHub Release Date](https://img.shields.io/github/release-date/microsoft/DxCapsViewer?style=for-the-badge)](https://github.com/microsoft/DxCapsViewer/releases/latest) [![GitHub (Pre-)Release Date](https://img.shields.io/github/release-date-pre/microsoft/DxCapsViewer?color=a0a0a0&label=Prerelease&style=for-the-badge)](https://github.com/microsoft/DxCapsViewer/releases)
 
-![GitHub last commit](https://img.shields.io/github/last-commit/microsoft/DxCapsViewer?style=for-the-badge) ![Azure DevOps build](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/1534?style=for-the-badge)
+![GitHub last commit](https://img.shields.io/github/last-commit/microsoft/DxCapsViewer?style=for-the-badge) ![Azure DevOps build VS 2019](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2205?label=BUILD%20%28VS%202019%29&style=for-the-badge) ![Azure DevOps build VS 2022](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2206?label=BUILD%20%28VS%202022%29&style=for-the-badge)
 
 ![DirectX Logo](https://github.com/microsoft/DxCapsViewer/wiki/Dx_Logo.gif)  The **DirectX Caps Viewer** shows information about Direct3D 9, 10.0, 10.1, 11.x, and 12.
 
