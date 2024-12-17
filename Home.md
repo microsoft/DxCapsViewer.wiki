@@ -36,6 +36,17 @@ Using the command-line, you can generate a VS 2022 sln/vcxproj using:
 cmake -G "Visual Studio 17 2022" -A x64 -B out -DCMAKE_SYSTEM_VERSION=10.0.19041.0
 ```
 
+There are a number of CMake Presets available as well which you can use:
+
+```
+cmake --preset=x64-Debug
+cmake --build out\build\x64-Debug
+```
+
+You can also make use of VCPKG for the latest DirectX 12 headers, the DirectX 12 Agility SDK, and/or the latest WARP.
+
+> With VS 2022 17.6 or later, you can get VCPKG as a VS component via the `Microsoft.VisualStudio.Component.Vcpkg` component.
+
 # Background
 
 The ``DxCapsViewer.exe`` tool dates back to early versions of the DirectX SDK, and shipped up through the legacy DirectX SDK (June 2010) release. A version of this tool was then added to the Windows SDK for Windows 8, and it continues to ship in the Windows 10 SDK.
