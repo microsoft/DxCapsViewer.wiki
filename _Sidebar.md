@@ -3,6 +3,11 @@
 * Windows 10
 * Windows 8.1
 
+# For Development
+* Visual Studio 2022
+* Visual Studio 2019 (16.11)
+* clang/LLVM v12 - v19
+
 # Related Projects
 
 [DirectX Tool Kit for DirectX 11](https://github.com/Microsoft/DirectXTK)
