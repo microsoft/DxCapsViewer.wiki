@@ -7,6 +7,7 @@
 * Visual Studio 2022
 * Visual Studio 2019 (16.11)
 * clang/LLVM v12 - v19
+* CMake 3.20
 
 # Related Projects
 
